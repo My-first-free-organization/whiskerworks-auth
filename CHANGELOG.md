@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 165
-- auth: maintenance and dependency updates (2026-12-05 13:22)
+## Sprint 166
+- auth: maintenance and dependency updates (2026-12-05 17:25)
